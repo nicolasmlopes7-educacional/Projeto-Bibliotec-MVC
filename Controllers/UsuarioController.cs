@@ -87,7 +87,7 @@ public class UsuarioController : Controller
                 ModelState.AddModelError("DataNascimento", "Data de nascimento inválida.");
             }
 
-            bool cursoExiste = await _context.Curso.AnyAsync(c => c.IdCurso == model.IdCurso)
+            bool cursoExiste = await _context.Curso.AnyAsync(c => c.IdCurso == model.IdCurso);
 
 
             if (!cursoExiste)
